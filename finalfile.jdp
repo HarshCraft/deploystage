@@ -5,7 +5,7 @@ pipeline {
 
         stage('PULL') {
             steps {
-                    git 'https://github.com/HarshCraft/Thirdstagepipeline.git'
+                    git 'https://github.com/HarshCraft/deploystage.git'
             }
         }
 
